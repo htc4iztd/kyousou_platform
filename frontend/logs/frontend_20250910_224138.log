@@ -1,0 +1,5 @@
+2025-09-10 22:41:38,851 - INFO - ログファイル: C:\Users\hiroki furuya\source\repos\creative_hack\repo\creative-hack-app\frontend\logs\frontend_20250910_224138.log
+2025-09-10 22:41:39,267 - INFO - Node.js version: v22.15.1
+2025-09-10 22:41:39,267 - INFO - npm version: 11.4.2
+2025-09-10 22:41:39,268 - INFO - Next.js 開発サーバーを起動しています...
+2025-09-10 22:41:39,270 - ERROR - 予期しないエラーが発生しました: [WinError 2] 指定されたファイルが見つかりません。

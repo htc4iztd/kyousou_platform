@@ -1,0 +1,13 @@
+2025-09-10 22:42:53,594 - INFO - ログファイル: C:\Users\hiroki furuya\source\repos\creative_hack\repo\creative-hack-app\frontend\logs\frontend_20250910_224253.log
+2025-09-10 22:42:53,918 - INFO - Node.js version: v22.15.1
+2025-09-10 22:42:53,918 - INFO - npm version: 11.4.2
+2025-09-10 22:42:53,919 - INFO - Next.js 開発サーバーを起動しています...
+2025-09-10 22:42:53,928 - INFO - フロントエンドサーバーのプロセスID: 7528
+2025-09-10 22:42:53,929 - INFO - フロントエンドサーバーが起動しました。
+2025-09-10 22:42:53,929 - INFO - アクセスURL: http://localhost:3000
+2025-09-10 22:42:53,930 - INFO - 停止するには Ctrl+C を押してください。
+2025-09-10 22:42:54,244 - INFO - [Next.js] > creative-hack-frontend@0.1.0 dev
+2025-09-10 22:42:54,245 - INFO - [Next.js] > next dev
+2025-09-10 22:42:54,892 - INFO - [Next.js] 笞 Port 3000 is in use, trying 3001 instead.
+2025-09-10 22:42:57,325 - INFO - [Next.js] 笆ｲ Next.js 13.5.11
+2025-09-10 22:42:57,326 - ERROR - 予期しないエラーが発生しました: 'cp932' codec can't decode byte 0x93 in position 73: illegal multibyte sequence

@@ -1,0 +1,23 @@
+2025-09-10 22:44:04,583 - INFO - ログファイル: C:\Users\hiroki furuya\source\repos\creative_hack\repo\creative-hack-app\frontend\logs\frontend_20250910_224404.log
+2025-09-10 22:44:04,897 - INFO - Node.js version: v22.15.1
+2025-09-10 22:44:04,898 - INFO - npm version: 11.4.2
+2025-09-10 22:44:04,898 - INFO - Next.js 開発サーバーを起動しています...
+2025-09-10 22:44:04,905 - INFO - フロントエンドサーバーのプロセスID: 41560
+2025-09-10 22:44:04,905 - INFO - フロントエンドサーバーが起動しました。
+2025-09-10 22:44:04,905 - INFO - アクセスURL: http://localhost:3000
+2025-09-10 22:44:04,910 - INFO - 停止するには Ctrl+C を押してください。
+2025-09-10 22:44:05,194 - INFO - [Next.js] > creative-hack-frontend@0.1.0 dev
+2025-09-10 22:44:05,194 - INFO - [Next.js] > next dev
+2025-09-10 22:44:05,784 - INFO - [Next.js] ⚠ Port 3000 is in use, trying 3001 instead.
+2025-09-10 22:44:05,785 - INFO - [Next.js] ⚠ Port 3001 is in use, trying 3002 instead.
+2025-09-10 22:44:08,054 - INFO - [Next.js] ▲ Next.js 13.5.11
+2025-09-10 22:44:08,054 - INFO - [Next.js] - Local:        http://localhost:3002
+2025-09-10 22:44:08,055 - INFO - [Next.js] - Environments: .env.local
+2025-09-10 22:44:08,055 - INFO - [Next.js] ✓ Ready in 2.3s
+2025-09-10 22:44:31,468 - INFO - [Next.js] ○ Compiling / ...
+2025-09-10 22:44:32,169 - INFO - [Next.js] ✓ Compiled / in 3.7s (992 modules)
+2025-09-10 22:44:36,853 - INFO - [Next.js] ✓ Compiled /login in 2.7s (1237 modules)
+2025-09-10 22:44:40,870 - INFO - [Next.js] ✓ Compiled /register in 170ms (1243 modules)
+2025-09-10 22:52:17,119 - INFO - Ctrl+C が押されました。サーバーを停止しています...
+2025-09-10 22:52:17,124 - INFO - フロントエンドサーバーを停止しました。
+2025-09-10 22:52:17,126 - INFO - スクリプトが終了しました。

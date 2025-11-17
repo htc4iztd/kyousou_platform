@@ -1,0 +1,107 @@
+2025-09-11 01:02:08,581 [INFO] app.auth - [REGISTER] 登録リクエスト: username=furuya hiroki, email=htc4iztd333@gmail.com
+2025-09-11 01:02:08,627 [WARNING] app.auth - [REGISTER] 重複メール: htc4iztd333@gmail.com
+2025-09-11 01:02:18,752 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-11 01:02:18,991 [INFO] app.auth - [LOGIN] 既存セッション削除: count=1
+2025-09-11 01:02:19,004 [INFO] app.auth - [LOGIN] ログイン成功: user_id=5, token=発行済
+2025-09-11 01:07:10,803 [INFO] app.auth - [REGISTER] 登録リクエスト: username=furuya hiroki, email=htc4iztd333@gmail.com
+2025-09-11 01:07:11,070 [INFO] app.auth - [REGISTER] 登録成功: user_id=1, email=htc4iztd333@gmail.com
+2025-09-11 01:07:11,071 [INFO] app.auth - [REGISTER] メール認証URL: http://localhost:3000/verify-email/66c65552-0c77-4755-9346-2856a05fb289
+2025-09-11 01:07:11,072 [INFO] app.auth - Scheduled verification email to htc4iztd333@gmail.com
+2025-09-11 01:07:11,075 [INFO] app.services.mailer - Using Amazon SES to send email to htc4iztd333@gmail.com
+2025-09-11 01:07:11,086 [INFO] botocore.credentials - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-11 01:07:12,006 [INFO] app.services.mailer - SES: Email sent successfully. MessageId=0108019934618808-d314f988-1fe8-4f86-9bd3-b3991a57618a-000000
+2025-09-11 01:07:12,006 [INFO] app.services.mailer - Email sent successfully to htc4iztd333@gmail.com
+2025-09-11 01:07:19,062 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-11 01:07:19,272 [INFO] app.auth - [LOGIN] 既存セッション削除: count=0
+2025-09-11 01:07:19,283 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-11 01:31:52,939 [INFO] app.auth - [REGISTER] 登録リクエスト: username=furuya hiroki, email=hr-furuya@kddi.com
+2025-09-11 01:31:52,942 [WARNING] app.auth - [REGISTER] 重複ユーザー名: furuya hiroki
+2025-09-11 01:32:00,775 [INFO] app.auth - [REGISTER] 登録リクエスト: username=furuya hiroki2, email=hr-furuya@kddi.com
+2025-09-11 01:32:00,989 [INFO] app.auth - [REGISTER] 登録成功: user_id=2, email=hr-furuya@kddi.com
+2025-09-11 01:32:00,989 [INFO] app.auth - [REGISTER] メール認証URL: http://localhost:3000/verify-email/d2fae1d9-aaed-4123-88d5-070e6c40e40e
+2025-09-11 01:32:00,989 [INFO] app.auth - Scheduled verification email to hr-furuya@kddi.com
+2025-09-11 01:32:00,991 [INFO] app.services.mailer - Using Amazon SES to send email to hr-furuya@kddi.com
+2025-09-11 01:32:01,726 [ERROR] app.services.mailer - Failed to send email to hr-furuya@kddi.com: Email rejected by SES: Email address is not verified. The following identities failed the check in region AP-SOUTHEAST-2: hr-furuya@kddi.com
+2025-09-11 01:32:09,309 [INFO] app.auth - [LOGIN] ログイン試行: username=hr-furuya@kddi.com
+2025-09-11 01:32:09,311 [WARNING] app.auth - [LOGIN] 認証失敗: username=hr-furuya@kddi.com
+2025-09-11 01:32:16,572 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki2
+2025-09-11 01:32:16,776 [INFO] app.auth - [LOGIN] 既存セッション削除: count=0
+2025-09-11 01:32:16,781 [INFO] app.auth - [LOGIN] ログイン成功: user_id=2, token=発行済
+2025-09-11 07:18:48,364 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-11 07:18:48,570 [INFO] app.auth - [LOGIN] 既存セッション削除: count=1
+2025-09-11 07:18:48,579 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-11 07:19:09,024 [INFO] app.services.mailer - Using Amazon SES to send email to htc4iztd333@gmail.com
+2025-09-11 07:19:09,774 [INFO] app.services.mailer - SES: Email sent successfully. MessageId=0108019935b612a7-741d2251-cc24-4c76-8a37-812d128c9b15-000000
+2025-09-11 07:19:09,775 [INFO] app.services.mailer - Email sent successfully to htc4iztd333@gmail.com
+2025-09-11 08:20:06,881 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-11 08:20:07,138 [INFO] app.auth - [LOGIN] 既存セッション削除: count=1
+2025-09-11 08:20:07,149 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-11 08:27:57,809 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-11 08:27:58,073 [INFO] app.auth - [LOGIN] 既存セッション削除: count=1
+2025-09-11 08:27:58,081 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-11 08:51:42,447 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-11 08:51:42,669 [INFO] app.auth - [LOGIN] 既存セッション削除: count=1
+2025-09-11 08:51:42,676 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-11 23:49:02,865 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-11 23:49:03,192 [INFO] app.auth - [LOGIN] 既存セッション削除: count=1
+2025-09-11 23:49:03,211 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-12 00:24:48,988 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-12 00:24:48,990 [WARNING] app.auth - [LOGIN] 認証失敗: username=furuya hiroki
+2025-09-12 00:24:54,818 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-12 00:24:54,821 [WARNING] app.auth - [LOGIN] 認証失敗: username=furuya hiroki
+2025-09-12 00:25:25,812 [INFO] app.auth - [REGISTER] 登録リクエスト: username=furuya hiroki, email=htc4iztd333@outlook.jp
+2025-09-12 00:25:26,070 [INFO] app.auth - [REGISTER] 登録成功: user_id=1, email=htc4iztd333@outlook.jp
+2025-09-12 00:25:26,070 [INFO] app.auth - [REGISTER] メール認証URL: http://localhost:3000/verify-email/6f5f4bf9-2a15-4c90-9766-46efda0c3f73
+2025-09-12 00:25:26,071 [INFO] app.auth - Scheduled verification email to htc4iztd333@outlook.jp
+2025-09-12 00:25:26,072 [INFO] app.services.mailer - Using Amazon SES to send email to htc4iztd333@outlook.jp
+2025-09-12 00:25:26,116 [INFO] botocore.credentials - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-12 00:25:27,094 [ERROR] app.services.mailer - Failed to send email to htc4iztd333@outlook.jp: Email rejected by SES: Email address is not verified. The following identities failed the check in region AP-SOUTHEAST-2: htc4iztd333@outlook.jp
+2025-09-12 00:25:36,645 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-12 00:25:36,860 [INFO] app.auth - [LOGIN] 既存セッション削除: count=0
+2025-09-12 00:25:36,868 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-12 00:44:02,376 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-12 00:44:02,581 [INFO] app.auth - [LOGIN] 既存セッション削除: count=1
+2025-09-12 00:44:02,590 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-15 13:41:21,428 [INFO] app.auth - [LOGIN] ログイン試行: username=hr-furuya@kddi.com
+2025-09-15 13:41:21,445 [WARNING] app.auth - [LOGIN] 認証失敗: username=hr-furuya@kddi.com
+2025-09-15 13:41:32,185 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-15 13:41:32,492 [INFO] app.auth - [LOGIN] 既存セッション削除: count=1
+2025-09-15 13:41:32,517 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-15 21:01:12,628 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-15 21:01:12,856 [INFO] app.auth - [LOGIN] 既存セッション削除: count=1
+2025-09-15 21:01:12,875 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-15 21:01:16,418 [INFO] app.services.mailer - Using Amazon SES to send email to htc4iztd333@outlook.jp
+2025-09-15 21:01:16,501 [INFO] botocore.credentials - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-15 21:01:17,950 [ERROR] app.services.mailer - Failed to send email to htc4iztd333@outlook.jp: Email rejected by SES: Email address is not verified. The following identities failed the check in region AP-SOUTHEAST-2: htc4iztd333@outlook.jp
+2025-09-15 21:11:54,890 [INFO] app.services.mailer - Using Amazon SES to send email to htc4iztd333@outlook.jp
+2025-09-15 21:11:55,690 [ERROR] app.services.mailer - Failed to send email to htc4iztd333@outlook.jp: Email rejected by SES: Email address is not verified. The following identities failed the check in region AP-SOUTHEAST-2: htc4iztd333@outlook.jp
+2025-09-15 21:12:05,381 [INFO] app.services.mailer - Using Amazon SES to send email to htc4iztd333@outlook.jp
+2025-09-15 21:12:06,153 [ERROR] app.services.mailer - Failed to send email to htc4iztd333@outlook.jp: Email rejected by SES: Email address is not verified. The following identities failed the check in region AP-SOUTHEAST-2: htc4iztd333@outlook.jp
+2025-09-15 21:12:08,630 [INFO] app.services.mailer - Using Amazon SES to send email to htc4iztd333@outlook.jp
+2025-09-15 21:12:09,330 [ERROR] app.services.mailer - Failed to send email to htc4iztd333@outlook.jp: Email rejected by SES: Email address is not verified. The following identities failed the check in region AP-SOUTHEAST-2: htc4iztd333@outlook.jp
+2025-09-15 21:55:29,530 [INFO] app.services.mailer - Using Amazon SES to send email to htc4iztd333@outlook.jp
+2025-09-15 21:55:30,330 [ERROR] app.services.mailer - Failed to send email to htc4iztd333@outlook.jp: Email rejected by SES: Email address is not verified. The following identities failed the check in region AP-SOUTHEAST-2: htc4iztd333@outlook.jp
+2025-09-15 22:06:41,627 [INFO] app.auth - [LOGIN] ログイン試行: username=furuya hiroki
+2025-09-15 22:06:41,865 [INFO] app.auth - [LOGIN] 既存セッション削除: count=1
+2025-09-15 22:06:41,871 [INFO] app.auth - [LOGIN] ログイン成功: user_id=1, token=発行済
+2025-09-15 22:16:07,299 [INFO] app.services.mailer - Using Amazon SES to send email to htc4iztd333@outlook.jp
+2025-09-15 22:16:07,319 [INFO] botocore.credentials - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-15 22:16:08,291 [ERROR] app.services.mailer - SES send failed: Email rejected by SES: Email address is not verified. The following identities failed the check in region AP-SOUTHEAST-2: htc4iztd333@outlook.jp
+2025-09-15 22:16:08,291 [INFO] app.services.mailer - Using SMTP to send email to htc4iztd333@outlook.jp (host=localhost, port=1025, tls=False)
+2025-09-15 22:16:12,389 [ERROR] app.services.mailer - SMTP send failed: Error connecting to localhost on port 1025: [WinError 1225] リモート コンピューターによりネットワーク接続が拒否されました。
+2025-09-15 22:16:12,390 [WARNING] app.services.mailer - EMAIL_MODE=console (or fallback): Email not sent via SMTP/SES. Logging instead.
+To: htc4iztd333@outlook.jp
+Subject: New Vote on your Business Plan
+Text:
+
+HTML:
+
+    <html>
+      <body>
+        <p>投票通知</p>
+        <p>furuya hiroki さんが、あなたのプラン「a」に投票しました。</p>
+        <p><a href="http://localhost:3000/business-plans/1">詳細を確認</a></p>
+      </body>
+    </html>
+    
+

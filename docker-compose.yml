@@ -1,0 +1,81 @@
+version: "3.9"
+
+services:
+  nginx:
+    image: nginx:1.25-alpine
+    depends_on:
+      - frontend
+      - backend
+      - mailhog
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./certs:/etc/nginx/certs:ro
+    networks:
+      - webnet
+
+  frontend:
+    image: node:18-alpine
+    working_dir: /app/frontend
+    command: sh -c "npm ci && npm run dev"
+    environment:
+      - NEXT_PUBLIC_API_BASE_URL=http://backend:8000
+      - NEXT_PUBLIC_WS_URL=wss://localhost/ws
+      - NEXT_PUBLIC_ORIGIN=https://localhost
+    volumes:
+      - ./:/app
+    expose:
+      - "3000"
+    networks:
+      - webnet
+
+  backend:
+    image: python:3.11-slim
+    working_dir: /app/backend
+    command: sh -c "pip install --no-cache-dir -r requirements.txt && python -c 'import app.database as d; import app.models.models as m; m.Base.metadata.create_all(bind=d.engine)' && uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    environment:
+      - DATABASE_URL=postgresql://postgres:postgres@db:5432/postgres
+      - SMTP_HOST=mailhog
+      - SMTP_PORT=1025
+      - SMTP_USER=
+      - SMTP_PASS=
+      - SMTP_USE_TLS=false
+      - FRONTEND_BASE_URL=https://localhost
+    volumes:
+      - ./:/app
+    expose:
+      - "8000"
+    depends_on:
+      - db
+    networks:
+      - webnet
+
+  mailhog:
+    image: mailhog/mailhog:latest
+    expose:
+      - "1025"
+      - "8025"
+    networks:
+      - webnet
+
+  db:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_USER=postgres
+      - POSTGRES_DB=postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    expose:
+      - "5432"
+    networks:
+      - webnet
+
+volumes:
+  pgdata:
+
+networks:
+  webnet:
+    driver: bridge
